@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQs | Adams Accountants Birmingham — Common Accounting Questions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo">
+        <img src="https://www.genspark.ai/api/files/s/oRfp3gWZ?token=Z0FBQUFBQnAzVUdsMTRmdWRnUDFac3NPbjlET0lsTkkzMzhTRnFIR2J1cW0wRW10MWd3UUF3eV9KaF9PUW8yWklRYjdXbGFwMzUtTnhQNkVJU2k1SEpGNmxkeFREdzY1VURUQVlhUm9ET25KTUlwOC01Z2xrSVVSMDlrbUhjMXZXSVdSOGxGUDI3LWo5OVo2R3BXTFFxelFRYnBySmt2dVNqZm1Rckd3SF9mdHRRb3R2S0tfVkE3TWYyaUdtZzltSmF0SFNRbGlzX1hEN3k0X1VfRzFKdEkwOVc1OXlwVUxJOGxRRFNOVGcwb1BUN3dfQmIxSGpnREZnQUpFX3ZMbG8wZ1RNbFI5V1l6WkcwaFlJWTZUZkxsR0tLMHJrQW9OQUE9PQ" alt="Adams Accountants" />
+      </a>
+      <div class="navbar-menu">
+        <ul class="navbar-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html" class="active">FAQs</a></li>
+        </ul>
+        <div class="navbar-cta"><a href="contact.html" class="btn btn-primary">Free Consultation</a></div>
+      </div>
+      <button class="navbar-toggle"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+  <div class="overlay"></div>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <ul class="breadcrumb">
+        <li><a href="index.html">Home</a></li>
+        <li class="sep"><i class="fas fa-chevron-right" style="font-size:0.7rem;"></i></li>
+        <li>FAQs</li>
+      </ul>
+      <div class="faq-hero-content">
+        <h1 style="color:#fff;margin-bottom:16px;">Frequently Asked <span style="color:#6ee09a;">Questions</span></h1>
+        <p style="color:rgba(255,255,255,0.8);font-size:1.1rem;max-width:580px;">Find answers to common questions about our services, fees, processes, and accounting in general.</p>
+        <div class="faq-search-wrap">
+          <input type="text" id="faq-search" placeholder="Search questions..." />
+          <button><i class="fas fa-search"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ CONTENT -->
+  <section class="section">
+    <div class="container">
+      <div class="faq-grid">
+        <!-- CATEGORIES SIDEBAR -->
+        <aside class="faq-categories fade-in-left">
+          <h4 style="margin-bottom:16px;font-size:0.85rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--gray-mid);">Categories</h4>
+          <ul class="faq-cat-list">
+            <li>
+              <button class="faq-cat-btn active" data-category="general">
+                <i class="fas fa-info-circle"></i> General
+              </button>
+            </li>
+            <li>
+              <button class="faq-cat-btn" data-category="tax">
+                <i class="fas fa-file-invoice-dollar"></i> Tax Returns
+              </button>
+            </li>
+            <li>
+              <button class="faq-cat-btn" data-category="vat">
+                <i class="fas fa-percentage"></i> VAT
+              </button>
+            </li>
+            <li>
+              <button class="faq-cat-btn" data-category="payroll">
+                <i class="fas fa-users"></i> Payroll
+              </button>
+            </li>
+            <li>
+              <button class="faq-cat-btn" data-category="company">
+                <i class="fas fa-building"></i> Limited Companies
+              </button>
+            </li>
+            <li>
+              <button class="faq-cat-btn" data-category="cis">
+                <i class="fas fa-hard-hat"></i> CIS
+              </button>
+            </li>
+            <li>
+              <button class="faq-cat-btn" data-category="fees">
+                <i class="fas fa-pound-sign"></i> Fees & Pricing
+              </button>
+            </li>
+            <li>
+              <button class="faq-cat-btn" data-category="switching">
+                <i class="fas fa-exchange-alt"></i> Switching Accountants
+              </button>
+            </li>
+          </ul>
+
+          <!-- QUICK CONTACT BOX -->
+          <div style="background:var(--green-pale);border-radius:16px;padding:24px;margin-top:32px;">
+            <h5 style="color:var(--charcoal);margin-bottom:10px;font-size:0.95rem;">Can't find your answer?</h5>
+            <p style="font-size:0.85rem;color:var(--gray-mid);margin-bottom:16px;">Contact us directly — we're always happy to help.</p>
+            <a href="tel:01217726555" class="btn btn-primary" style="width:100%;justify-content:center;margin-bottom:10px;font-size:0.85rem;padding:10px 16px;">
+              <i class="fas fa-phone"></i> 0121 772 6555
+            </a>
+            <a href="contact.html" class="btn btn-outline" style="width:100%;justify-content:center;font-size:0.85rem;padding:10px 16px;">
+              Send a Message
+            </a>
+          </div>
+        </aside>
+
+        <!-- FAQ ACCORDION SECTIONS -->
+        <div class="faq-content fade-in-right">
+
+          <!-- GENERAL -->
+          <div class="faq-group active" data-category="general">
+            <div class="faq-section-title"><i class="fas fa-info-circle"></i> General Questions</div>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Where is Adams Accountants based?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                We are based at Adams House, 274 Green Lane, Small Heath, Birmingham B9 5DL. We primarily serve businesses in Birmingham and across the West Midlands, but can also support clients further afield via telephone and email.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                How long has Adams Accountants been in business?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                We were established in 2001 and have been serving Birmingham's small business community for over 23 years. Our firm is led by MZ Baig and MI Baig, who hold BA Hons Economics, B.Com, and ICAP qualifications respectively.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Are your accountants professionally qualified?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Yes. Our principals hold qualifications from the Institute of Chartered Accountants of Pakistan (ICAP), along with BA Hons Economics and Bachelor of Commerce (B.Com) degrees. These are internationally recognised professional accounting qualifications.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                What types of clients do you work with?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                We work with a wide range of clients including sole traders, freelancers, limited companies, partnerships, and landlords. We specialise in small to medium-sized businesses across all sectors including retail, restaurants, construction, property, healthcare, and more.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Can you act as my agent with HMRC?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Yes. We can register as your authorised agent with HMRC, allowing us to communicate directly with HMRC on your behalf. This means you don't need to deal with HMRC directly — we handle all correspondence and submissions for you.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Do I need to visit your office in person?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Not necessarily. While we welcome clients to our office for consultations, we can also work entirely remotely via telephone, email, and cloud accounting software. Many of our clients prefer to simply email their documents or use shared digital platforms.
+              </div>
+            </div>
+          </div>
+
+          <!-- TAX RETURNS -->
+          <div class="faq-group" data-category="tax">
+            <div class="faq-section-title"><i class="fas fa-file-invoice-dollar"></i> Tax Returns</div>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Do I need to file a Self Assessment tax return?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                You need to file a Self Assessment return if you're self-employed, a sole trader, a partner in a business, a company director, or if you earn more than £10,000 from rental income. You may also need to file if you have complex tax affairs or significant investment income. If you're unsure, contact us for a free assessment.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                When is the Self Assessment deadline?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                The deadline for online Self Assessment returns is 31 January following the end of the tax year (5 April). For paper returns, the deadline is 31 October. We strongly recommend completing your return well before the deadline to avoid any late filing penalties.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                What documents do I need for my tax return?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                The documents needed vary depending on your situation but typically include: P60/P45 from employment, P11D for benefits, bank statements, invoices and receipts for business income and expenses, rental income records, mortgage statements (for landlords), and any dividend certificates. We provide a detailed checklist to all new clients.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Can you help reduce my tax bill legally?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Absolutely. Tax planning is a core part of our service. We identify all allowable expenses, reliefs, and allowances applicable to your situation — ensuring you pay exactly what you're legally required to pay, not a penny more. This is completely legitimate tax efficiency, not tax avoidance.
+              </div>
+            </div>
+          </div>
+
+          <!-- VAT -->
+          <div class="faq-group" data-category="vat">
+            <div class="faq-section-title"><i class="fas fa-percentage"></i> VAT Questions</div>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                When do I need to register for VAT?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                You must register for VAT when your taxable turnover exceeds £90,000 in any rolling 12-month period (as of 2024). You can also voluntarily register before reaching this threshold, which may be beneficial if you have significant VAT costs or deal mainly with VAT-registered businesses. We can advise on whether voluntary registration makes sense for you.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                What is Making Tax Digital (MTD) for VAT?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Making Tax Digital (MTD) is HMRC's initiative to move all tax record-keeping and submissions to digital systems. All VAT-registered businesses must now use MTD-compatible software to keep digital records and submit VAT returns. We are fully MTD-compliant and can help you transition to digital accounting if you haven't already.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                What VAT scheme is best for my business?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                There are several VAT schemes available including Standard Rate, Flat Rate, Annual Accounting, and Cash Accounting. The right scheme depends on your turnover, cash flow, and sector. The Flat Rate Scheme can sometimes be advantageous for certain businesses. We'll assess your situation and recommend the most beneficial scheme for you.
+              </div>
+            </div>
+          </div>
+
+          <!-- PAYROLL -->
+          <div class="faq-group" data-category="payroll">
+            <div class="faq-section-title"><i class="fas fa-users"></i> Payroll Questions</div>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                What is RTI (Real Time Information) payroll?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                RTI is the system by which employers report payroll information to HMRC every time they pay employees, rather than annually. Submissions must be made on or before each pay date. We handle all RTI submissions as part of our payroll service, ensuring you remain compliant and avoid penalties.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Can you set up payroll for a new business?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Yes. We can register your business as an employer with HMRC, set up PAYE, and manage all ongoing payroll from day one. Whether you have 1 employee or 50, we provide a complete payroll management service including payslips, statutory pay calculations, and year-end returns.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Do you handle auto-enrolment pension contributions?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                We can assist with auto-enrolment compliance, including assessing your workforce, setting up pension schemes, and ensuring contributions are correctly calculated and reported. If you have employees, auto-enrolment obligations apply and non-compliance can result in significant penalties.
+              </div>
+            </div>
+          </div>
+
+          <!-- LIMITED COMPANIES -->
+          <div class="faq-group" data-category="company">
+            <div class="faq-section-title"><i class="fas fa-building"></i> Limited Company Questions</div>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                What accounts does a limited company need to file?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                A limited company must file: (1) Annual statutory accounts with Companies House, (2) Corporation Tax return (CT600) with HMRC, (3) Confirmation Statement (formerly Annual Return) with Companies House. Filing deadlines vary but typically fall 9 months after your financial year end. We handle all of these for you.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                What is the most tax-efficient way to pay myself as a director?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Most directors pay themselves a combination of a low salary (up to the NI threshold) plus dividends from company profits. This is generally more tax-efficient than a high salary alone. The optimal split depends on your personal circumstances and other income. We provide tailored dividend/salary planning as part of our service.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Can you help me form a limited company?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Yes. We handle the complete company formation process including registering your company with Companies House, obtaining a Unique Taxpayer Reference (UTR), setting up PAYE, and advising on VAT registration. We also advise on whether incorporating as a limited company is the right structure for your business.
+              </div>
+            </div>
+          </div>
+
+          <!-- CIS -->
+          <div class="faq-group" data-category="cis">
+            <div class="faq-section-title"><i class="fas fa-hard-hat"></i> CIS (Construction Industry Scheme)</div>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                What is the Construction Industry Scheme (CIS)?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                CIS is a scheme where contractors deduct money from payments to subcontractors and pass it directly to HMRC as an advance payment towards tax and National Insurance. Deductions are 20% for registered subcontractors and 30% for unregistered ones. We handle CIS registration, monthly returns, and refund claims.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Can I claim a CIS tax refund?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Yes. Many subcontractors overpay tax through CIS deductions throughout the year and are due a refund when their Self Assessment is filed. We regularly recover significant CIS refunds for our construction clients. Contact us to find out how much you may be owed.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                I'm a contractor — what are my CIS obligations?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                As a contractor, you must: register with HMRC as a CIS contractor, verify your subcontractors with HMRC, make the correct deductions, file monthly CIS returns by the 19th of each month, and provide deduction statements to subcontractors. Failure to comply can result in penalties. We can manage all of this for you.
+              </div>
+            </div>
+          </div>
+
+          <!-- FEES -->
+          <div class="faq-group" data-category="fees">
+            <div class="faq-section-title"><i class="fas fa-pound-sign"></i> Fees & Pricing</div>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                How much do you charge for your services?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                We offer competitive, transparent pricing tailored to your specific needs and business size. We provide fixed-fee quotes upfront — no hourly billing, no hidden extras. To get a personalised quote, contact us for a free consultation. We are consistently rated as excellent value for money by our clients.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Are there any hidden fees?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Absolutely not. We believe in complete transparency. You will always receive a clear, written quote before any work begins. If additional work is required beyond the original scope, we will always discuss this with you and agree on any additional costs before proceeding.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Can I pay monthly for your services?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Yes. For ongoing services such as bookkeeping, payroll, or annual accounts packages, we offer the option to spread the cost with monthly payments. This makes budgeting easier for small businesses. Ask us about our payment plan options when you get in touch.
+              </div>
+            </div>
+          </div>
+
+          <!-- SWITCHING -->
+          <div class="faq-group" data-category="switching">
+            <div class="faq-section-title"><i class="fas fa-exchange-alt"></i> Switching Accountants</div>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                How do I switch from my current accountant to Adams Accountants?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Switching accountants is straightforward. Once you instruct us, we contact your previous accountant on your behalf to obtain all relevant files and information. This is known as a "professional clearance" and is standard practice. You simply sign an authorisation form — we handle all the administrative handover.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Can I switch accountants mid-year?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                Yes, you can switch at any time — you don't have to wait until the end of a financial year. Mid-year switches are very common and we are experienced in handling them smoothly. We will pick up from wherever your previous accountant left off.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                Will I lose any financial history by switching?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                No. All your financial history belongs to you. Your previous accountant is professionally obliged to hand over all your records. We will request and organise all previous years' accounts, tax returns, and working papers to ensure complete continuity of your financial records.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <div class="accordion-header">
+                What if I'm unhappy with my current accountant?
+                <div class="accordion-icon"><i class="fas fa-plus"></i></div>
+              </div>
+              <div class="accordion-body">
+                If you're unhappy with your current accountant — whether due to poor communication, missed deadlines, or high fees — we are here to help. Book a free consultation and we'll review your current situation, identify any outstanding issues, and provide a plan to get your accounts up to date. Many clients find switching to us saves them both money and stress.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STILL HAVE QUESTIONS -->
+  <section class="section bg-gray">
+    <div class="container">
+      <div class="section-header center fade-in">
+        <div class="section-badge"><i class="fas fa-question-circle"></i> Still Have Questions?</div>
+        <h2 class="section-title">We're Here to <span>Help</span></h2>
+        <p class="section-subtitle">Can't find the answer you're looking for? Contact our team directly — we're always happy to help.</p>
+      </div>
+      <div class="grid-3 fade-in delay-1">
+        <div class="card" style="text-align:center;">
+          <div class="card-icon" style="margin:0 auto 20px;"><i class="fas fa-phone"></i></div>
+          <h4>Call Us</h4>
+          <p style="margin-bottom:16px;">Speak directly with one of our accountants — no call centres.</p>
+          <a href="tel:01217726555" class="btn btn-primary" style="width:100%;justify-content:center;">0121 772 6555</a>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="card-icon" style="margin:0 auto 20px;"><i class="fas fa-envelope"></i></div>
+          <h4>Email Us</h4>
+          <p style="margin-bottom:16px;">Send your question and we'll respond within 24 hours.</p>
+          <a href="mailto:adamsaccountants786@hotmail.co.uk" class="btn btn-primary" style="width:100%;justify-content:center;font-size:0.82rem;">Send Email</a>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="card-icon" style="margin:0 auto 20px;"><i class="fas fa-calendar-check"></i></div>
+          <h4>Book Consultation</h4>
+          <p style="margin-bottom:16px;">Book a free, no-obligation meeting with our team.</p>
+          <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid-4" style="gap:48px;">
+        <div>
+          <div class="footer-logo"><img src="https://www.genspark.ai/api/files/s/oRfp3gWZ?token=Z0FBQUFBQnAzVUdsMTRmdWRnUDFac3NPbjlET0lsTkkzMzhTRnFIR2J1cW0wRW10MWd3UUF3eV9KaF9PUW8yWklRYjdXbGFwMzUtTnhQNkVJU2k1SEpGNmxkeFREdzY1VURUQVlhUm9ET25KTUlwOC01Z2xrSVVSMDlrbUhjMXZXSVdSOGxGUDI3LWo5OVo2R3BXTFFxelFRYnBySmt2dVNqZm1Rckd3SF9mdHRRb3R2S0tfVkE3TWYyaUdtZzltSmF0SFNRbGlzX1hEN3k0X1VfRzFKdEkwOVc1OXlwVUxJOGxRRFNOVGcwb1BUN3dfQmIxSGpnREZnQUpFX3ZMbG8wZ1RNbFI5V1l6WkcwaFlJWTZUZkxsR0tLMHJrQW9OQUE9PQ" alt="Adams Accountants" /></div>
+          <p style="font-size:0.88rem;color:rgba(255,255,255,0.55);line-height:1.7;">Professional accounting for Birmingham's businesses. Est. 2001.</p>
+          <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);margin-top:12px;">MZ Baig & MI Baig<br/>BA Hons Economics, B.Com, ICAP</p>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="industries.html"><i class="fas fa-chevron-right"></i> Industries</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            <li><a href="faq.html"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Our Services</h5>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Bookkeeping</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Self Assessment</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Company Accounts</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> VAT Returns</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Payroll</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> CIS Returns</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <ul class="footer-contact" style="list-style:none;">
+            <li><i class="fas fa-phone"></i><a href="tel:01217726555" style="color:rgba(255,255,255,0.7);">0121 772 6555</a></li>
+            <li><i class="fas fa-mobile-alt"></i><a href="tel:07739345997" style="color:rgba(255,255,255,0.7);">07739 345997</a></li>
+            <li><i class="fas fa-envelope"></i><a href="mailto:adamsaccountants786@hotmail.co.uk" style="color:rgba(255,255,255,0.7);">adamsaccountants786@hotmail.co.uk</a></li>
+            <li><i class="fas fa-map-marker-alt"></i>Adams House, 274 Green Lane, Small Heath, Birmingham B9 5DL</li>
+            <li><i class="fas fa-globe"></i><a href="https://adamsaccountants.co.uk" style="color:var(--green-light);">adamsaccountants.co.uk</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2024 Adams Accountants. All rights reserved. | MZ Baig & MI Baig (BA Hons Economics, B.Com, ICAP)</p>
+        <p><a href="https://adamsaccountants.co.uk">adamsaccountants.co.uk</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // FAQ Category Switching
+    document.querySelectorAll('.faq-cat-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const cat = this.dataset.category;
+        // Active button
+        document.querySelectorAll('.faq-cat-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        // Show/hide groups
+        document.querySelectorAll('.faq-group').forEach(group => {
+          group.classList.toggle('active', group.dataset.category === cat);
+        });
+      });
+    });
+
+    // FAQ Search
+    const searchInput = document.getElementById('faq-search');
+    if (searchInput) {
+      searchInput.addEventListener('input', function() {
+        const q = this.value.toLowerCase().trim();
+        if (!q) {
+          // Reset to active category
+          const activeCat = document.querySelector('.faq-cat-btn.active');
+          if (activeCat) activeCat.click();
+          return;
+        }
+        // Search all
+        document.querySelectorAll('.faq-group').forEach(g => g.classList.remove('active'));
+        let any = false;
+        document.querySelectorAll('.accordion-item').forEach(item => {
+          const text = item.innerText.toLowerCase();
+          const match = text.includes(q);
+          item.style.display = match ? '' : 'none';
+          if (match) {
+            item.closest('.faq-group').classList.add('active');
+            any = true;
+          }
+        });
+        // Show parent
+        document.querySelectorAll('.faq-group.active').forEach(g => {
+          Array.from(g.querySelectorAll('.accordion-item')).forEach(i => {
+            if (i.style.display === '') {
+              // Keep visible
+            }
+          });
+        });
+      });
+    }
+  </script>
+</body>
+</html>

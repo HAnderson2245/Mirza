@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adams Accountants | Trusted Accounting Solutions Since 2001</title>
+  <meta name="description" content="Adams Accountants — affordable, reliable accounting services for small businesses in Birmingham since 2001. Led by MZ Baig & MI Baig." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css" />
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/variations.css" />
+
+  <style>
+    /* ---- Variation Switcher Bar ---- */
+    .var-switcher {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2000;
+      background: rgba(26,26,46,0.95);
+      backdrop-filter: blur(20px);
+      border-radius: 100px;
+      padding: 8px;
+      display: flex;
+      gap: 4px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.3);
+    }
+    .var-btn {
+      padding: 10px 20px;
+      border-radius: 100px;
+      border: none;
+      cursor: pointer;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.6);
+      background: transparent;
+      transition: all 0.3s ease;
+      white-space: nowrap;
+    }
+    .var-btn:hover { color: rgba(255,255,255,0.9); }
+    .var-btn.active {
+      background: var(--green-primary);
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(30,122,69,0.4);
+    }
+    .var-label {
+      padding: 10px 12px;
+      color: rgba(255,255,255,0.35);
+      font-size: 0.75rem;
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+    }
+    .variation-page { display: none; }
+    .variation-page:first-child { display: block; }
+  </style>
+</head>
+<body>
+
+<!-- ======================================
+     VARIATION SWITCHER
+     ====================================== -->
+<div class="var-switcher">
+  <span class="var-label">Layout:</span>
+  <button class="var-btn active" data-variation="v1">✦ Classic Pro</button>
+  <button class="var-btn" data-variation="v2">◈ Modern Split</button>
+  <button class="var-btn" data-variation="v3">◉ Bold Dark</button>
+</div>
+
+<div class="overlay"></div>
+
+<!-- ==========================================
+     VARIATION 1 — CLASSIC PROFESSIONAL
+     ========================================== -->
+<div class="variation-page" id="v1">
+
+  <!-- NAVBAR V1 -->
+  <nav class="navbar" id="nav-v1">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo">
+        <img src="https://www.genspark.ai/api/files/s/oRfp3gWZ?token=Z0FBQUFBQnAzVUdsMTRmdWRnUDFac3NPbjlET0lsTkkzMzhTRnFIR2J1cW0wRW10MWd3UUF3eV9KaF9PUW8yWklRYjdXbGFwMzUtTnhQNkVJU2k1SEpGNmxkeFREdzY1VURUQVlhUm9ET25KTUlwOC01Z2xrSVVSMDlrbUhjMXZXSVdSOGxGUDI3LWo5OVo2R3BXTFFxelFRYnBySmt2dVNqZm1Rckd3SF9mdHRRb3R2S0tfVkE3TWYyaUdtZzltSmF0SFNRbGlzX1hEN3k0X1VfRzFKdEkwOVc1OXlwVUxJOGxRRFNOVGcwb1BUN3dfQmIxSGpnREZnQUpFX3ZMbG8wZ1RNbFI5V1l6WkcwaFlJWTZUZkxsR0tLMHJrQW9OQUE9PQ" alt="Adams Accountants" />
+      </a>
+      <div class="navbar-menu" id="menu-v1">
+        <ul class="navbar-nav">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+        </ul>
+        <div class="navbar-cta">
+          <a href="contact.html" class="btn btn-primary">Free Consultation</a>
+        </div>
+      </div>
+      <button class="navbar-toggle" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- HERO V1 — Full-Screen with Finance Imagery -->
+  <section class="v1-hero">
+    <div class="v1-hero-bg">
+      <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1800&auto=format&fit=crop&q=80" alt="Professional accounting office" />
+      <div class="v1-hero-overlay"></div>
+    </div>
+    <div class="container v1-hero-content">
+      <div class="v1-hero-text fade-in">
+        <div class="v1-badge">
+          <span class="tag"><i class="fas fa-award"></i> Established 2001</span>
+        </div>
+        <h1>Trusted Accounting<br />Solutions <span>Since 2001</span></h1>
+        <p class="v1-hero-sub">Affordable, reliable, and professional accounting services tailored for small businesses across Birmingham & the West Midlands.</p>
+        <div class="v1-hero-actions">
+          <a href="contact.html" class="btn btn-primary btn-lg">
+            <i class="fas fa-rocket"></i> Get Started
+          </a>
+          <a href="contact.html" class="btn btn-outline-white btn-lg">
+            <i class="fas fa-phone"></i> Contact Us
+          </a>
+        </div>
+        <div class="v1-hero-trust">
+          <div class="v1-trust-item"><i class="fas fa-shield-check"></i> Qualified ICAP Accountants</div>
+          <div class="v1-trust-item"><i class="fas fa-star"></i> 20+ Years Experience</div>
+          <div class="v1-trust-item"><i class="fas fa-users"></i> 500+ Happy Clients</div>
+        </div>
+      </div>
+      <div class="v1-hero-card fade-in delay-2">
+        <div class="quick-contact-card">
+          <h4><i class="fas fa-phone-alt" style="color:var(--green-light)"></i> Quick Contact</h4>
+          <div class="qc-item"><i class="fas fa-phone"></i> <a href="tel:01217726555">0121 772 6555</a></div>
+          <div class="qc-item"><i class="fas fa-mobile-alt"></i> <a href="tel:07739345997">07739 345997</a></div>
+          <div class="qc-item"><i class="fas fa-envelope"></i> <a href="mailto:adamsaccountants786@hotmail.co.uk">adamsaccountants786@hotmail.co.uk</a></div>
+          <div class="qc-item"><i class="fas fa-map-marker-alt"></i> Adams House, 274 Green Lane, Small Heath, Birmingham B9 5DL</div>
+          <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:16px;">Book Free Consultation</a>
+        </div>
+      </div>
+    </div>
+    <div class="v1-scroll-indicator">
+      <div class="v1-scroll-dot"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- TRUST BAR V1 -->
+  <section class="v1-trust-bar">
+    <div class="container">
+      <div class="v1-stats-row">
+        <div class="v1-stat fade-in">
+          <div class="stat-number"><span class="counter-num" data-target="23" data-suffix="+">23+</span></div>
+          <div class="stat-label">Years in Business</div>
+        </div>
+        <div class="v1-stat-divider"></div>
+        <div class="v1-stat fade-in delay-1">
+          <div class="stat-number"><span class="counter-num" data-target="500" data-suffix="+">500+</span></div>
+          <div class="stat-label">Clients Served</div>
+        </div>
+        <div class="v1-stat-divider"></div>
+        <div class="v1-stat fade-in delay-2">
+          <div class="stat-number"><span class="counter-num" data-target="98" data-suffix="%">98%</span></div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="v1-stat-divider"></div>
+        <div class="v1-stat fade-in delay-3">
+          <div class="stat-number"><span class="counter-num" data-target="15" data-suffix="+">15+</span></div>
+          <div class="stat-label">Service Types</div>
+        </div>
+        <div class="v1-stat-divider"></div>
+        <div class="v1-stat fade-in delay-4">
+          <div class="stat-number"><span class="counter-num" data-target="2001" data-suffix="">2001</span></div>
+          <div class="stat-label">Established</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW V1 -->
+  <section class="section">
+    <div class="container">
+      <div class="v1-about-grid">
+        <div class="v1-about-img fade-in-left">
+          <div class="img-stack">
+            <img src="https://images.unsplash.com/photo-1664575602276-acd073f104c1?w=700&auto=format&fit=crop&q=80" alt="Professional accountants at work" class="img-main" />
+            <div class="img-badge-float">
+              <i class="fas fa-award"></i>
+              <div>
+                <strong>ICAP Certified</strong>
+                <span>Professional Firm</span>
+              </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=400&auto=format&fit=crop&q=80" alt="Team meeting" class="img-secondary" />
+          </div>
+        </div>
+        <div class="v1-about-content fade-in-right">
+          <div class="section-badge"><i class="fas fa-building"></i> About Our Firm</div>
+          <h2 class="section-title">A Legacy of Trust &<br /><span>Financial Excellence</span></h2>
+          <div class="divider"></div>
+          <p>Founded in 2001, Adams Accountants has built a strong reputation for delivering affordable, accurate, and professional accounting services to small businesses and individuals across Birmingham and the wider West Midlands.</p>
+          <p style="margin-top:16px;">Led by <strong>MZ Baig & MI Baig</strong> (BA Hons Economics, B.Com, ICAP), our firm combines academic expertise with real-world business insight to provide solutions that genuinely help your finances thrive.</p>
+          <div class="v1-about-features">
+            <div class="v1-feature-item">
+              <div class="v1-feature-icon"><i class="fas fa-check"></i></div>
+              <span>Fully qualified ICAP accountants with decades of combined experience</span>
+            </div>
+            <div class="v1-feature-item">
+              <div class="v1-feature-icon"><i class="fas fa-check"></i></div>
+              <span>Affordable, transparent pricing with no hidden fees</span>
+            </div>
+            <div class="v1-feature-item">
+              <div class="v1-feature-icon"><i class="fas fa-check"></i></div>
+              <span>Personal, one-to-one service — you're never just a number</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:32px;">
+            <a href="about.html" class="btn btn-primary"><i class="fas fa-arrow-right"></i> Learn More</a>
+            <a href="contact.html" class="btn btn-outline">Contact Us Today</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES PREVIEW V1 -->
+  <section class="section bg-gray">
+    <div class="container">
+      <div class="section-header center fade-in">
+        <div class="section-badge"><i class="fas fa-briefcase"></i> What We Offer</div>
+        <h2 class="section-title">Our <span>Services</span></h2>
+        <p class="section-subtitle">From bookkeeping to tax returns, we provide comprehensive accounting solutions for every stage of your business journey.</p>
+      </div>
+      <div class="grid-4 fade-in delay-1">
+        <div class="v1-service-card">
+          <div class="v1-service-icon"><i class="fas fa-calculator"></i></div>
+          <h4>Bookkeeping</h4>
+          <p>Accurate records, organised finances, peace of mind.</p>
+        </div>
+        <div class="v1-service-card">
+          <div class="v1-service-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+          <h4>Tax Returns</h4>
+          <p>Personal & corporate tax filing done right, on time.</p>
+        </div>
+        <div class="v1-service-card">
+          <div class="v1-service-icon"><i class="fas fa-chart-bar"></i></div>
+          <h4>Payroll Services</h4>
+          <p>Stress-free payroll management for your team.</p>
+        </div>
+        <div class="v1-service-card">
+          <div class="v1-service-icon"><i class="fas fa-building"></i></div>
+          <h4>Company Formation</h4>
+          <p>Start right with proper business registration & setup.</p>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:44px;">
+        <a href="services.html" class="btn btn-primary btn-lg">
+          <i class="fas fa-arrow-right"></i> View All Services
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US V1 -->
+  <section class="section">
+    <div class="container">
+      <div class="v1-why-grid">
+        <div class="v1-why-img fade-in-left">
+          <img src="https://images.unsplash.com/photo-1573164713712-03790a178651?w=800&auto=format&fit=crop&q=80" alt="Professional business meeting" />
+          <div class="v1-why-badge">
+            <div class="v1-badge-inner">
+              <i class="fas fa-star" style="color:#f59e0b"></i>
+              <div>
+                <strong>Trusted by 500+</strong>
+                <span>Local Businesses</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="fade-in-right">
+          <div class="section-badge"><i class="fas fa-thumbs-up"></i> Why Adams?</div>
+          <h2 class="section-title">The Smarter Choice for<br /><span>Your Business Finances</span></h2>
+          <div class="divider"></div>
+          <div class="v1-why-items">
+            <div class="v1-why-item">
+              <div class="v1-why-icon"><i class="fas fa-pound-sign"></i></div>
+              <div>
+                <h4>Affordable Pricing</h4>
+                <p>Competitive, transparent rates tailored to your business size — no surprise bills.</p>
+              </div>
+            </div>
+            <div class="v1-why-item">
+              <div class="v1-why-icon"><i class="fas fa-user-graduate"></i></div>
+              <div>
+                <h4>Expert Team</h4>
+                <p>BA Hons Economics, B.Com, and ICAP qualified professionals with 20+ years experience.</p>
+              </div>
+            </div>
+            <div class="v1-why-item">
+              <div class="v1-why-icon"><i class="fas fa-handshake"></i></div>
+              <div>
+                <h4>Trusted Locally</h4>
+                <p>Proudly serving Birmingham's small business community since 2001.</p>
+              </div>
+            </div>
+            <div class="v1-why-item">
+              <div class="v1-why-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4>Always Reliable</h4>
+                <p>Deadlines met, returns filed correctly, compliance maintained — every time.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES V1 -->
+  <section class="section bg-green-light">
+    <div class="container">
+      <div class="section-header center fade-in">
+        <div class="section-badge"><i class="fas fa-industry"></i> Industries We Serve</div>
+        <h2 class="section-title">Accounting for Every<br /><span>Business Type</span></h2>
+        <p class="section-subtitle">From sole traders to growing SMEs — we understand the unique financial needs of every sector.</p>
+      </div>
+      <div class="v1-industries-grid fade-in delay-1">
+        <div class="v1-industry-card">
+          <div class="v1-ind-icon"><i class="fas fa-store"></i></div>
+          <span>Retail & Shops</span>
+        </div>
+        <div class="v1-industry-card">
+          <div class="v1-ind-icon"><i class="fas fa-utensils"></i></div>
+          <span>Restaurants & Cafés</span>
+        </div>
+        <div class="v1-industry-card">
+          <div class="v1-ind-icon"><i class="fas fa-hard-hat"></i></div>
+          <span>Construction</span>
+        </div>
+        <div class="v1-industry-card">
+          <div class="v1-ind-icon"><i class="fas fa-tshirt"></i></div>
+          <span>Fashion & Wholesale</span>
+        </div>
+        <div class="v1-industry-card">
+          <div class="v1-ind-icon"><i class="fas fa-car"></i></div>
+          <span>Automotive</span>
+        </div>
+        <div class="v1-industry-card">
+          <div class="v1-ind-icon"><i class="fas fa-laptop"></i></div>
+          <span>IT & Tech</span>
+        </div>
+        <div class="v1-industry-card">
+          <div class="v1-ind-icon"><i class="fas fa-home"></i></div>
+          <span>Property & Landlords</span>
+        </div>
+        <div class="v1-industry-card">
+          <div class="v1-ind-icon"><i class="fas fa-heartbeat"></i></div>
+          <span>Healthcare</span>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:40px;">
+        <a href="industries.html" class="btn btn-primary">Explore Industries <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS V1 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header center fade-in">
+        <div class="section-badge"><i class="fas fa-quote-left"></i> Client Reviews</div>
+        <h2 class="section-title">What Our <span>Clients Say</span></h2>
+      </div>
+      <div class="grid-3 fade-in delay-1">
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"Adams Accountants has been handling our books for over 8 years. Absolutely reliable, affordable, and always on top of tax deadlines. Couldn't ask for more."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div>
+              <div class="testimonial-name">Ahmad Khan</div>
+              <div class="testimonial-role">Restaurant Owner, Birmingham</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"Professional, clear, and straightforward. They sorted out my self-assessment and saved me a lot of stress and money. Highly recommend to any small business."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SR</div>
+            <div>
+              <div class="testimonial-name">Sara Rashid</div>
+              <div class="testimonial-role">Retail Shop Owner</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"I've tried several accountants before but none come close to Adams. Great value, expert advice, and they genuinely care about your business."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MI</div>
+            <div>
+              <div class="testimonial-name">Mohammed Iqbal</div>
+              <div class="testimonial-role">Construction Contractor</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA V1 -->
+  <section class="cta-section">
+    <div class="container text-center">
+      <div class="fade-in">
+        <div class="section-badge" style="background:rgba(255,255,255,0.15);color:#fff;margin-bottom:20px;display:inline-flex;">
+          <i class="fas fa-phone-alt"></i> Ready to Get Started?
+        </div>
+        <h2 style="color:#fff;margin-bottom:20px;font-size:clamp(2rem,4vw,3rem);">Let's Simplify Your Accounting</h2>
+        <p style="color:rgba(255,255,255,0.85);font-size:1.1rem;max-width:560px;margin:0 auto 40px;">Book a free, no-obligation consultation today. Our expert team is ready to help your business stay compliant, save money, and grow.</p>
+        <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn-white btn-lg"><i class="fas fa-calendar-check"></i> Book Free Consultation</a>
+          <a href="tel:01217726555" class="btn btn-outline-white btn-lg"><i class="fas fa-phone"></i> 0121 772 6555</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT HIGHLIGHT V1 -->
+  <section class="section">
+    <div class="container">
+      <div class="v1-contact-grid">
+        <div class="fade-in-left">
+          <div class="section-badge"><i class="fas fa-map-marker-alt"></i> Find Us</div>
+          <h2 class="section-title">Get in <span>Touch</span></h2>
+          <div class="divider"></div>
+          <p>We're based in the heart of Small Heath, Birmingham — and we're always here when you need us.</p>
+          <div class="v1-contact-items">
+            <div class="v1-contact-item">
+              <div class="v1-contact-icon"><i class="fas fa-phone"></i></div>
+              <div><strong>Telephone</strong><br /><a href="tel:01217726555">0121 772 6555</a></div>
+            </div>
+            <div class="v1-contact-item">
+              <div class="v1-contact-icon"><i class="fas fa-mobile-alt"></i></div>
+              <div><strong>Mobile</strong><br /><a href="tel:07739345997">07739 345997</a></div>
+            </div>
+            <div class="v1-contact-item">
+              <div class="v1-contact-icon"><i class="fas fa-envelope"></i></div>
+              <div><strong>Email</strong><br /><a href="mailto:adamsaccountants786@hotmail.co.uk">adamsaccountants786@hotmail.co.uk</a></div>
+            </div>
+            <div class="v1-contact-item">
+              <div class="v1-contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><strong>Address</strong><br />Adams House, 274 Green Lane,<br />Small Heath, Birmingham B9 5DL</div>
+            </div>
+          </div>
+        </div>
+        <div class="fade-in-right">
+          <div class="v1-map-placeholder">
+            <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&auto=format&fit=crop&q=80" alt="Birmingham office" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-lg);" />
+            <div class="v1-map-overlay">
+              <div class="v1-map-pin">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Adams House, Small Heath</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER V1 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid-4" style="gap:48px;">
+        <div>
+          <div class="footer-logo">
+            <img src="https://www.genspark.ai/api/files/s/oRfp3gWZ?token=Z0FBQUFBQnAzVUdsMTRmdWRnUDFac3NPbjlET0lsTkkzMzhTRnFIR2J1cW0wRW10MWd3UUF3eV9KaF9PUW8yWklRYjdXbGFwMzUtTnhQNkVJU2k1SEpGNmxkeFREdzY1VURUQVlhUm9ET25KTUlwOC01Z2xrSVVSMDlrbUhjMXZXSVdSOGxGUDI3LWo5OVo2R3BXTFFxelFRYnBySmt2dVNqZm1Rckd3SF9mdHRRb3R2S0tfVkE3TWYyaUdtZzltSmF0SFNRbGlzX1hEN3k0X1VfRzFKdEkwOVc1OXlwVUxJOGxRRFNOVGcwb1BUN3dfQmIxSGpnREZnQUpFX3ZMbG8wZ1RNbFI5V1l6WkcwaFlJWTZUZkxsR0tLMHJrQW9OQUE9PQ" alt="Adams Accountants" />
+          </div>
+          <p style="font-size:0.88rem;color:rgba(255,255,255,0.55);line-height:1.7;margin-bottom:16px;">Professional accounting services for small businesses across Birmingham & the West Midlands. Est. 2001.</p>
+          <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);">MZ Baig & MI Baig<br/>BA Hons Economics, B.Com, ICAP</p>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="industries.html"><i class="fas fa-chevron-right"></i> Industries</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+            <li><a href="faq.html"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Our Services</h5>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Bookkeeping</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Tax Returns</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Payroll</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> VAT Returns</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Company Formation</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Sole Trader Accounts</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact Info</h5>
+          <ul class="footer-contact" style="list-style:none;">
+            <li><i class="fas fa-phone"></i> <a href="tel:01217726555" style="color:rgba(255,255,255,0.7);">0121 772 6555</a></li>
+            <li><i class="fas fa-mobile-alt"></i> <a href="tel:07739345997" style="color:rgba(255,255,255,0.7);">07739 345997</a></li>
+            <li><i class="fas fa-envelope"></i> <a href="mailto:adamsaccountants786@hotmail.co.uk" style="color:rgba(255,255,255,0.7);">adamsaccountants786@hotmail.co.uk</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Adams House, 274 Green Lane, Small Heath, Birmingham B9 5DL</li>
+            <li><i class="fas fa-globe"></i> <a href="https://adamsaccountants.co.uk" style="color:var(--green-light);">adamsaccountants.co.uk</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2024 Adams Accountants. All rights reserved. | MZ Baig & MI Baig (BA Hons Economics, B.Com, ICAP)</p>
+        <p><a href="https://adamsaccountants.co.uk">adamsaccountants.co.uk</a></p>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- END V1 -->
+
+
+<!-- ==========================================
+     VARIATION 2 — MODERN SPLIT LAYOUT
+     ========================================== -->
+<div class="variation-page" id="v2">
+
+  <!-- NAVBAR V2 -->
+  <nav class="navbar" id="nav-v2">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo">
+        <img src="https://www.genspark.ai/api/files/s/oRfp3gWZ?token=Z0FBQUFBQnAzVUdsMTRmdWRnUDFac3NPbjlET0lsTkkzMzhTRnFIR2J1cW0wRW10MWd3UUF3eV9KaF9PUW8yWklRYjdXbGFwMzUtTnhQNkVJU2k1SEpGNmxkeFREdzY1VURUQVlhUm9ET25KTUlwOC01Z2xrSVVSMDlrbUhjMXZXSVdSOGxGUDI3LWo5OVo2R3BXTFFxelFRYnBySmt2dVNqZm1Rckd3SF9mdHRRb3R2S0tfVkE3TWYyaUdtZzltSmF0SFNRbGlzX1hEN3k0X1VfRzFKdEkwOVc1OXlwVUxJOGxRRFNOVGcwb1BUN3dfQmIxSGpnREZnQUpFX3ZMbG8wZ1RNbFI5V1l6WkcwaFlJWTZUZkxsR0tLMHJrQW9OQUE9PQ" alt="Adams Accountants" />
+      </a>
+      <div class="navbar-menu" id="menu-v2">
+        <ul class="navbar-nav">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+        </ul>
+        <div class="navbar-cta">
+          <a href="contact.html" class="btn btn-primary">Free Consultation</a>
+        </div>
+      </div>
+      <button class="navbar-toggle" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- HERO V2 — Split Layout -->
+  <section class="v2-hero">
+    <div class="v2-hero-left">
+      <div class="v2-hero-content fade-in">
+        <div class="section-badge"><i class="fas fa-certificate"></i> Est. 2001 · ICAP Qualified</div>
+        <h1>Your Finances,<br /><span>Expertly Handled</span></h1>
+        <p style="font-size:1.1rem;color:var(--gray-dark);margin:24px 0 36px;max-width:480px;line-height:1.75;">Reliable, affordable accounting for Birmingham's small businesses. Professional service, transparent pricing, real results.</p>
+        <div style="display:flex;gap:16px;flex-wrap:wrap;margin-bottom:48px;">
+          <a href="contact.html" class="btn btn-primary btn-lg"><i class="fas fa-arrow-right"></i> Get Started</a>
+          <a href="services.html" class="btn btn-outline btn-lg">Our Services</a>
+        </div>
+        <div class="v2-trust-badges">
+          <div class="v2-badge"><i class="fas fa-shield-alt"></i> ICAP Certified</div>
+          <div class="v2-badge"><i class="fas fa-users"></i> 500+ Clients</div>
+          <div class="v2-badge"><i class="fas fa-star"></i> 23 Years</div>
+        </div>
+      </div>
+    </div>
+    <div class="v2-hero-right">
+      <div class="v2-hero-imgs fade-in-right">
+        <div class="v2-img-primary">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=900&auto=format&fit=crop&q=80" alt="Professional accountant" />
+        </div>
+        <div class="v2-floating-cards">
+          <div class="v2-float-card">
+            <i class="fas fa-check-circle" style="color:var(--green-primary)"></i>
+            <div><strong>On-Time Filing</strong><br /><span>Zero missed deadlines</span></div>
+          </div>
+          <div class="v2-float-card v2-float-card-2">
+            <i class="fas fa-pound-sign" style="color:var(--green-primary)"></i>
+            <div><strong>Cost Savings</strong><br /><span>Avg. 30% tax savings</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP V2 -->
+  <div class="v2-trust-strip">
+    <div class="container">
+      <div class="v2-strip-inner">
+        <span class="v2-strip-label">Trusted by businesses in:</span>
+        <div class="v2-strip-items">
+          <span><i class="fas fa-map-pin"></i> Small Heath</span>
+          <span><i class="fas fa-map-pin"></i> Sparkbrook</span>
+          <span><i class="fas fa-map-pin"></i> Bordesley Green</span>
+          <span><i class="fas fa-map-pin"></i> Yardley</span>
+          <span><i class="fas fa-map-pin"></i> City Centre</span>
+          <span><i class="fas fa-map-pin"></i> Handsworth</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT V2 -->
+  <section class="section bg-gray">
+    <div class="container">
+      <div class="v2-about-grid">
+        <div class="fade-in-left">
+          <div class="section-badge"><i class="fas fa-building"></i> Est. 2001</div>
+          <h2 class="section-title">Over Two Decades of<br /><span>Trusted Expertise</span></h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:16px;">Since 2001, Adams Accountants has been the go-to accounting firm for small businesses across Birmingham. Led by <strong>MZ Baig & MI Baig</strong>, our team brings rigorous academic credentials and deep practical knowledge to every client.</p>
+          <p>We understand that for a small business, every penny counts. That's why we focus on maximising your savings, minimising your burden, and giving you back the time to run your business.</p>
+          <div class="v2-skills" style="margin-top:32px;">
+            <div class="v2-skill">
+              <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:0.9rem;font-weight:600;"><span>Tax Planning</span><span>96%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-width="96%" style="width:0"></div></div>
+            </div>
+            <div class="v2-skill" style="margin-top:16px;">
+              <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:0.9rem;font-weight:600;"><span>Business Advisory</span><span>92%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-width="92%" style="width:0"></div></div>
+            </div>
+            <div class="v2-skill" style="margin-top:16px;">
+              <div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:0.9rem;font-weight:600;"><span>Client Satisfaction</span><span>98%</span></div>
+              <div class="progress-bar"><div class="progress-fill" data-width="98%" style="width:0"></div></div>
+            </div>
+          </div>
+          <a href="about.html" class="btn btn-primary" style="margin-top:32px;"><i class="fas fa-arrow-right"></i> Our Story</a>
+        </div>
+        <div class="fade-in-right">
+          <div class="v2-stats-grid">
+            <div class="v2-stat-box">
+              <i class="fas fa-calendar"></i>
+              <div class="v2-stat-num counter-num" data-target="23" data-suffix="+">23+</div>
+              <span>Years Experience</span>
+            </div>
+            <div class="v2-stat-box v2-stat-green">
+              <i class="fas fa-users"></i>
+              <div class="v2-stat-num counter-num" data-target="500" data-suffix="+">500+</div>
+              <span>Clients Served</span>
+            </div>
+            <div class="v2-stat-box v2-stat-green">
+              <i class="fas fa-file-check"></i>
+              <div class="v2-stat-num counter-num" data-target="5000" data-suffix="+">5000+</div>
+              <span>Returns Filed</span>
+            </div>
+            <div class="v2-stat-box">
+              <i class="fas fa-smile"></i>
+              <div class="v2-stat-num counter-num" data-target="98" data-suffix="%">98%</div>
+              <span>Satisfaction Rate</span>
+            </div>
+          </div>
+          <div class="v2-team-card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&auto=format&fit=crop&q=80" alt="Principal accountant" />
+            <div>
+              <strong>MZ Baig & MI Baig</strong>
+              <span>BA Hons Economics, B.Com, ICAP</span>
+              <span class="tag" style="margin-top:4px;">Principal Accountants</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES V2 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header center fade-in">
+        <div class="section-badge"><i class="fas fa-cogs"></i> Services</div>
+        <h2 class="section-title">Everything Your Business <span>Needs</span></h2>
+        <p class="section-subtitle">Comprehensive accounting support — from daily bookkeeping to strategic tax planning.</p>
+      </div>
+      <div class="v2-services-grid fade-in delay-1">
+        <div class="v2-service-item">
+          <div class="v2-service-num">01</div>
+          <div class="v2-service-icon"><i class="fas fa-book"></i></div>
+          <h4>Bookkeeping</h4>
+          <p>Organised, accurate records so you always know where you stand financially.</p>
+        </div>
+        <div class="v2-service-item">
+          <div class="v2-service-num">02</div>
+          <div class="v2-service-icon"><i class="fas fa-file-alt"></i></div>
+          <h4>Self-Assessment</h4>
+          <p>Stress-free personal and sole trader tax returns, filed correctly every year.</p>
+        </div>
+        <div class="v2-service-item v2-service-featured">
+          <div class="v2-service-num" style="color:rgba(255,255,255,0.4);">03</div>
+          <div class="v2-service-icon" style="background:rgba(255,255,255,0.15);color:#fff;"><i class="fas fa-building"></i></div>
+          <h4 style="color:#fff;">Limited Company Accounts</h4>
+          <p style="color:rgba(255,255,255,0.8);">Annual accounts, corporation tax, and Companies House filings — all handled.</p>
+        </div>
+        <div class="v2-service-item">
+          <div class="v2-service-num">04</div>
+          <div class="v2-service-icon"><i class="fas fa-receipt"></i></div>
+          <h4>VAT Returns</h4>
+          <p>Accurate VAT submissions and MTD compliance for every business size.</p>
+        </div>
+        <div class="v2-service-item">
+          <div class="v2-service-num">05</div>
+          <div class="v2-service-icon"><i class="fas fa-users"></i></div>
+          <h4>Payroll Services</h4>
+          <p>Monthly payroll processing, payslips, and PAYE management.</p>
+        </div>
+        <div class="v2-service-item">
+          <div class="v2-service-num">06</div>
+          <div class="v2-service-icon"><i class="fas fa-chart-line"></i></div>
+          <h4>Business Advisory</h4>
+          <p>Strategic financial guidance to help your business grow profitably.</p>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:48px;">
+        <a href="services.html" class="btn btn-primary btn-lg"><i class="fas fa-list"></i> View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY V2 -->
+  <section class="section bg-green" style="position:relative;overflow:hidden;">
+    <div style="position:absolute;top:-100px;right:-100px;width:400px;height:400px;background:rgba(255,255,255,0.04);border-radius:50%;"></div>
+    <div style="position:absolute;bottom:-80px;left:-60px;width:300px;height:300px;background:rgba(255,255,255,0.04);border-radius:50%;"></div>
+    <div class="container">
+      <div class="section-header center fade-in" style="color:#fff;">
+        <div class="section-badge" style="background:rgba(255,255,255,0.15);color:#fff;"><i class="fas fa-star"></i> Why Choose Us</div>
+        <h2 style="color:#fff;margin-bottom:16px;">The Affordable, Professional<br />Choice for Your Business</h2>
+        <p style="color:rgba(255,255,255,0.75);">Here's why over 500 businesses in Birmingham trust Adams Accountants.</p>
+      </div>
+      <div class="grid-4 fade-in delay-1">
+        <div class="v2-why-card">
+          <div class="v2-why-icon"><i class="fas fa-pound-sign"></i></div>
+          <h4>Affordable</h4>
+          <p>Competitive, transparent pricing designed for small businesses — no hidden charges.</p>
+        </div>
+        <div class="v2-why-card">
+          <div class="v2-why-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h4>Qualified</h4>
+          <p>ICAP certified, BA Hons & B.Com qualified professionals with 20+ years of expertise.</p>
+        </div>
+        <div class="v2-why-card">
+          <div class="v2-why-icon"><i class="fas fa-handshake"></i></div>
+          <h4>Local & Trusted</h4>
+          <p>Rooted in Birmingham's community for 23 years — we understand local businesses.</p>
+        </div>
+        <div class="v2-why-card">
+          <div class="v2-why-icon"><i class="fas fa-bolt"></i></div>
+          <h4>Reliable</h4>
+          <p>Deadlines never missed, returns always accurate, and communication always clear.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES V2 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header center fade-in">
+        <div class="section-badge"><i class="fas fa-industry"></i> Industries</div>
+        <h2 class="section-title">Serving <span>Every Sector</span></h2>
+      </div>
+      <div class="v2-industries fade-in delay-1">
+        <div class="v2-ind-item"><i class="fas fa-store"></i><span>Retail</span></div>
+        <div class="v2-ind-item"><i class="fas fa-utensils"></i><span>Hospitality</span></div>
+        <div class="v2-ind-item"><i class="fas fa-hard-hat"></i><span>Construction</span></div>
+        <div class="v2-ind-item"><i class="fas fa-car"></i><span>Automotive</span></div>
+        <div class="v2-ind-item"><i class="fas fa-home"></i><span>Property</span></div>
+        <div class="v2-ind-item"><i class="fas fa-laptop"></i><span>Technology</span></div>
+        <div class="v2-ind-item"><i class="fas fa-heartbeat"></i><span>Healthcare</span></div>
+        <div class="v2-ind-item"><i class="fas fa-graduation-cap"></i><span>Education</span></div>
+      </div>
+      <div class="text-center" style="margin-top:40px;">
+        <a href="industries.html" class="btn btn-outline">View All Industries <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA V2 -->
+  <section class="v2-cta-section">
+    <div class="container">
+      <div class="v2-cta-inner fade-in">
+        <div class="v2-cta-text">
+          <h2>Let's Simplify<br />Your Accounting</h2>
+          <p>Ready to get organised, save money, and focus on growing your business? Let's talk.</p>
+        </div>
+        <div class="v2-cta-actions">
+          <a href="contact.html" class="btn btn-white btn-lg"><i class="fas fa-calendar-alt"></i> Book Consultation</a>
+          <div class="v2-cta-contact">
+            <a href="tel:01217726555"><i class="fas fa-phone"></i> 0121 772 6555</a>
+            <a href="tel:07739345997"><i class="fas fa-mobile-alt"></i> 07739 345997</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER V2 (same as V1) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid-4" style="gap:48px;">
+        <div>
+          <div class="footer-logo"><img src="https://www.genspark.ai/api/files/s/oRfp3gWZ?token=Z0FBQUFBQnAzVUdsMTRmdWRnUDFac3NPbjlET0lsTkkzMzhTRnFIR2J1cW0wRW10MWd3UUF3eV9KaF9PUW8yWklRYjdXbGFwMzUtTnhQNkVJU2k1SEpGNmxkeFREdzY1VURUQVlhUm9ET25KTUlwOC01Z2xrSVVSMDlrbUhjMXZXSVdSOGxGUDI3LWo5OVo2R3BXTFFxelFRYnBySmt2dVNqZm1Rckd3SF9mdHRRb3R2S0tfVkE3TWYyaUdtZzltSmF0SFNRbGlzX1hEN3k0X1VfRzFKdEkwOVc1OXlwVUxJOGxRRFNOVGcwb1BUN3dfQmIxSGpnREZnQUpFX3ZMbG8wZ1RNbFI5V1l6WkcwaFlJWTZUZkxsR0tLMHJrQW9OQUE9PQ" alt="Adams Accountants" /></div>
+          <p style="font-size:0.88rem;color:rgba(255,255,255,0.55);line-height:1.7;margin-bottom:16px;">Professional accounting services for Birmingham's small businesses. Est. 2001.</p>
+          <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);">MZ Baig & MI Baig<br/>BA Hons Economics, B.Com, ICAP</p>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="industries.html"><i class="fas fa-chevron-right"></i> Industries</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+            <li><a href="faq.html"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Our Services</h5>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Bookkeeping</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Tax Returns</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Payroll</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> VAT Returns</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Company Accounts</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Business Advisory</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Get In Touch</h5>
+          <ul class="footer-contact" style="list-style:none;">
+            <li><i class="fas fa-phone"></i> <a href="tel:01217726555" style="color:rgba(255,255,255,0.7);">0121 772 6555</a></li>
+            <li><i class="fas fa-mobile-alt"></i> <a href="tel:07739345997" style="color:rgba(255,255,255,0.7);">07739 345997</a></li>
+            <li><i class="fas fa-envelope"></i> <a href="mailto:adamsaccountants786@hotmail.co.uk" style="color:rgba(255,255,255,0.7);">adamsaccountants786@hotmail.co.uk</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Adams House, 274 Green Lane, Small Heath, Birmingham B9 5DL</li>
+            <li><i class="fas fa-globe"></i> <a href="https://adamsaccountants.co.uk" style="color:var(--green-light);">adamsaccountants.co.uk</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2024 Adams Accountants. All rights reserved.</p>
+        <p><a href="https://adamsaccountants.co.uk">adamsaccountants.co.uk</a></p>
+      </div>
+    </div>
+  </footer>
+</div><!-- END V2 -->
+
+
+<!-- ==========================================
+     VARIATION 3 — BOLD DARK ACCENT STYLE
+     ========================================== -->
+<div class="variation-page" id="v3">
+
+  <!-- NAVBAR V3 -->
+  <nav class="navbar" id="nav-v3">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo">
+        <img src="https://www.genspark.ai/api/files/s/oRfp3gWZ?token=Z0FBQUFBQnAzVUdsMTRmdWRnUDFac3NPbjlET0lsTkkzMzhTRnFIR2J1cW0wRW10MWd3UUF3eV9KaF9PUW8yWklRYjdXbGFwMzUtTnhQNkVJU2k1SEpGNmxkeFREdzY1VURUQVlhUm9ET25KTUlwOC01Z2xrSVVSMDlrbUhjMXZXSVdSOGxGUDI3LWo5OVo2R3BXTFFxelFRYnBySmt2dVNqZm1Rckd3SF9mdHRRb3R2S0tfVkE3TWYyaUdtZzltSmF0SFNRbGlzX1hEN3k0X1VfRzFKdEkwOVc1OXlwVUxJOGxRRFNOVGcwb1BUN3dfQmIxSGpnREZnQUpFX3ZMbG8wZ1RNbFI5V1l6WkcwaFlJWTZUZkxsR0tLMHJrQW9OQUE9PQ" alt="Adams Accountants" />
+      </a>
+      <div class="navbar-menu" id="menu-v3">
+        <ul class="navbar-nav">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="industries.html">Industries</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+        </ul>
+        <div class="navbar-cta">
+          <a href="contact.html" class="btn btn-primary">Free Consultation</a>
+        </div>
+      </div>
+      <button class="navbar-toggle" aria-label="Toggle Menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- HERO V3 — Dark + Bold + Geometric -->
+  <section class="v3-hero">
+    <div class="v3-hero-bg">
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1800&auto=format&fit=crop&q=80" alt="Professional team" />
+    </div>
+    <div class="v3-geometric-shapes">
+      <div class="v3-shape v3-shape-1"></div>
+      <div class="v3-shape v3-shape-2"></div>
+      <div class="v3-shape v3-shape-3"></div>
+    </div>
+    <div class="container v3-hero-content">
+      <div class="v3-hero-left fade-in">
+        <div class="v3-established">
+          <div class="v3-est-line"></div>
+          <span>Established 2001</span>
+        </div>
+        <h1 class="v3-hero-title">Simplify<br /><span class="v3-highlight">Your Tax.</span><br />Grow Your<br />Business.</h1>
+        <p class="v3-hero-sub">Professional, affordable accounting for Birmingham's small businesses. ICAP qualified. 23 years of trust.</p>
+        <div class="v3-hero-btns">
+          <a href="contact.html" class="btn btn-primary btn-lg"><i class="fas fa-calendar-alt"></i> Book Now</a>
+          <a href="services.html" class="btn btn-outline-white btn-lg"><i class="fas fa-list"></i> Our Services</a>
+        </div>
+        <div class="v3-hero-phones">
+          <a href="tel:01217726555"><i class="fas fa-phone"></i> 0121 772 6555</a>
+          <a href="tel:07739345997"><i class="fas fa-mobile-alt"></i> 07739 345997</a>
+        </div>
+      </div>
+      <div class="v3-hero-right fade-in-right">
+        <div class="v3-feature-list">
+          <div class="v3-feature">
+            <div class="v3-feature-icon"><i class="fas fa-pound-sign"></i></div>
+            <div class="v3-feature-text">
+              <strong>Affordable Pricing</strong>
+              <span>Transparent, no-hidden-fee structure</span>
+            </div>
+          </div>
+          <div class="v3-feature">
+            <div class="v3-feature-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="v3-feature-text">
+              <strong>ICAP Qualified</strong>
+              <span>BA Hons Economics, B.Com credentials</span>
+            </div>
+          </div>
+          <div class="v3-feature">
+            <div class="v3-feature-icon"><i class="fas fa-users"></i></div>
+            <div class="v3-feature-text">
+              <strong>500+ Clients</strong>
+              <span>Trusted across West Midlands</span>
+            </div>
+          </div>
+          <div class="v3-feature">
+            <div class="v3-feature-icon"><i class="fas fa-clock"></i></div>
+            <div class="v3-feature-text">
+              <strong>Always on Time</strong>
+              <span>Zero missed deadlines, guaranteed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="v3-hero-stats">
+      <div class="container">
+        <div class="v3-stats-bar">
+          <div class="v3-stat"><div class="v3-stat-num counter-num" data-target="23" data-suffix="+">23+</div><span>Years</span></div>
+          <div class="v3-stat-sep"></div>
+          <div class="v3-stat"><div class="v3-stat-num counter-num" data-target="500" data-suffix="+">500+</div><span>Clients</span></div>
+          <div class="v3-stat-sep"></div>
+          <div class="v3-stat"><div class="v3-stat-num counter-num" data-target="5000" data-suffix="+">5000+</div><span>Returns Filed</span></div>
+          <div class="v3-stat-sep"></div>
+          <div class="v3-stat"><div class="v3-stat-num counter-num" data-target="98" data-suffix="%">98%</div><span>Satisfaction</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT V3 -->
+  <section class="section">
+    <div class="container">
+      <div class="v3-about-grid">
+        <div class="fade-in-left">
+          <div class="v3-about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&auto=format&fit=crop&q=80" alt="Professional office" />
+            <div class="v3-about-accent"></div>
+          </div>
+        </div>
+        <div class="fade-in-right">
+          <div class="section-badge"><i class="fas fa-history"></i> Our Heritage</div>
+          <h2 class="section-title">Birmingham's<br /><span>Most Trusted</span><br />Accountants</h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:16px;">Since 2001, we've helped hundreds of small businesses across Birmingham navigate the complexities of tax, payroll, and business compliance — with professionalism, accuracy, and genuine care.</p>
+          <p>Our principals, <strong>MZ Baig & MI Baig</strong>, combine academic excellence (BA Hons Economics, B.Com, ICAP) with hands-on expertise to deliver results that make a real difference to your bottom line.</p>
+          <div class="v3-about-pills" style="margin-top:28px;">
+            <span class="v3-pill"><i class="fas fa-check"></i> ICAP Qualified</span>
+            <span class="v3-pill"><i class="fas fa-check"></i> MTD Ready</span>
+            <span class="v3-pill"><i class="fas fa-check"></i> HMRC Registered</span>
+            <span class="v3-pill"><i class="fas fa-check"></i> CIS Registered</span>
+          </div>
+          <a href="about.html" class="btn btn-primary" style="margin-top:32px;">Discover Our Story <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES V3 — Dark Card Grid -->
+  <section class="section v3-services-section">
+    <div class="container">
+      <div class="section-header center fade-in">
+        <div class="section-badge" style="background:rgba(255,255,255,0.1);color:#fff;"><i class="fas fa-briefcase"></i> Services</div>
+        <h2 style="color:#fff;margin-bottom:16px;">Our <span style="color:var(--green-light);">Services</span></h2>
+        <p style="color:rgba(255,255,255,0.65);">Full-spectrum accounting and financial services for businesses of every size.</p>
+      </div>
+      <div class="v3-services-grid fade-in delay-1">
+        <div class="v3-service-card">
+          <i class="fas fa-book-open"></i>
+          <h4>Bookkeeping</h4>
+          <p>Monthly or quarterly — we keep your records clean and compliant.</p>
+        </div>
+        <div class="v3-service-card">
+          <i class="fas fa-file-invoice"></i>
+          <h4>Self Assessment</h4>
+          <p>Personal tax returns filed accurately, maximising your allowances.</p>
+        </div>
+        <div class="v3-service-card v3-service-card-featured">
+          <i class="fas fa-building"></i>
+          <h4>Company Accounts</h4>
+          <p>Annual returns, corporation tax, and Companies House compliance.</p>
+        </div>
+        <div class="v3-service-card">
+          <i class="fas fa-percentage"></i>
+          <h4>VAT Returns</h4>
+          <p>MTD-compliant VAT submissions and registration support.</p>
+        </div>
+        <div class="v3-service-card">
+          <i class="fas fa-wallet"></i>
+          <h4>Payroll & PAYE</h4>
+          <p>Employee payroll, HMRC reporting, and RTI submissions handled.</p>
+        </div>
+        <div class="v3-service-card">
+          <i class="fas fa-lightbulb"></i>
+          <h4>Business Start-Up</h4>
+          <p>Company formation, UTR registration, and initial setup support.</p>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:48px;">
+        <a href="services.html" class="btn btn-primary btn-lg">View All Services <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY V3 -->
+  <section class="section">
+    <div class="container">
+      <div class="v3-why-grid">
+        <div class="fade-in-left">
+          <div class="section-badge"><i class="fas fa-shield-alt"></i> Why Choose Us</div>
+          <h2 class="section-title">Affordable. Qualified.<br /><span>Always Reliable.</span></h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:36px;">We combine professional expertise with genuine care for our clients' success. Here's what makes us different.</p>
+          <div class="v3-why-items">
+            <div class="v3-why-item">
+              <div class="v3-why-check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Transparent, Affordable Pricing</h4>
+                <p>We quote upfront — no hidden fees, no surprises. Pricing tailored to your business size.</p>
+              </div>
+            </div>
+            <div class="v3-why-item">
+              <div class="v3-why-check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Experienced ICAP Professionals</h4>
+                <p>Qualified accountants with 20+ years experience across diverse business sectors.</p>
+              </div>
+            </div>
+            <div class="v3-why-item">
+              <div class="v3-why-check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Locally Trusted, Locally Rooted</h4>
+                <p>Serving Birmingham's small business community since 2001 with local know-how.</p>
+              </div>
+            </div>
+            <div class="v3-why-item">
+              <div class="v3-why-check"><i class="fas fa-check"></i></div>
+              <div>
+                <h4>Proactive & Reliable Service</h4>
+                <p>We chase deadlines, monitor changes, and proactively advise — so you never fall behind.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="v3-why-img fade-in-right">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format&fit=crop&q=80" alt="Professional working" />
+          <div class="v3-why-overlay">
+            <div class="v3-why-badge"><i class="fas fa-award"></i> ICAP Certified Firm</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES V3 -->
+  <section class="section bg-gray">
+    <div class="container">
+      <div class="section-header center fade-in">
+        <div class="section-badge"><i class="fas fa-th-large"></i> Industries</div>
+        <h2 class="section-title">We Serve All <span>Sectors</span></h2>
+        <p class="section-subtitle">From sole traders to SMEs — we understand the unique needs of every industry.</p>
+      </div>
+      <div class="v3-industries-grid fade-in delay-1">
+        <div class="v3-ind-card">
+          <div class="v3-ind-img"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&auto=format&fit=crop&q=80" alt="Retail" /></div>
+          <div class="v3-ind-info"><i class="fas fa-store"></i><span>Retail & Shops</span></div>
+        </div>
+        <div class="v3-ind-card">
+          <div class="v3-ind-img"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&auto=format&fit=crop&q=80" alt="Restaurant" /></div>
+          <div class="v3-ind-info"><i class="fas fa-utensils"></i><span>Restaurants</span></div>
+        </div>
+        <div class="v3-ind-card">
+          <div class="v3-ind-img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=400&auto=format&fit=crop&q=80" alt="Construction" /></div>
+          <div class="v3-ind-info"><i class="fas fa-hard-hat"></i><span>Construction</span></div>
+        </div>
+        <div class="v3-ind-card">
+          <div class="v3-ind-img"><img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=400&auto=format&fit=crop&q=80" alt="Property" /></div>
+          <div class="v3-ind-info"><i class="fas fa-home"></i><span>Property</span></div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:40px;">
+        <a href="industries.html" class="btn btn-primary">All Industries <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA V3 -->
+  <section class="v3-cta-section">
+    <div class="container">
+      <div class="v3-cta-content fade-in">
+        <div class="v3-cta-left">
+          <h2>Let's Simplify<br />Your Accounting</h2>
+          <p>Join 500+ Birmingham businesses who trust Adams Accountants. Book your free, no-obligation consultation today.</p>
+          <a href="contact.html" class="btn btn-primary btn-lg" style="margin-top:32px;"><i class="fas fa-arrow-right"></i> Get Started Today</a>
+        </div>
+        <div class="v3-cta-right">
+          <div class="v3-contact-card">
+            <div class="v3-contact-row"><i class="fas fa-phone"></i> <a href="tel:01217726555">0121 772 6555</a></div>
+            <div class="v3-contact-row"><i class="fas fa-mobile-alt"></i> <a href="tel:07739345997">07739 345997</a></div>
+            <div class="v3-contact-row"><i class="fas fa-envelope"></i> <a href="mailto:adamsaccountants786@hotmail.co.uk">adamsaccountants786@hotmail.co.uk</a></div>
+            <div class="v3-contact-row"><i class="fas fa-map-marker-alt"></i> Adams House, 274 Green Lane, Small Heath, Birmingham B9 5DL</div>
+            <div class="v3-contact-row"><i class="fas fa-globe"></i> <a href="https://adamsaccountants.co.uk">adamsaccountants.co.uk</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER V3 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid-4" style="gap:48px;">
+        <div>
+          <div class="footer-logo"><img src="https://www.genspark.ai/api/files/s/oRfp3gWZ?token=Z0FBQUFBQnAzVUdsMTRmdWRnUDFac3NPbjlET0lsTkkzMzhTRnFIR2J1cW0wRW10MWd3UUF3eV9KaF9PUW8yWklRYjdXbGFwMzUtTnhQNkVJU2k1SEpGNmxkeFREdzY1VURUQVlhUm9ET25KTUlwOC01Z2xrSVVSMDlrbUhjMXZXSVdSOGxGUDI3LWo5OVo2R3BXTFFxelFRYnBySmt2dVNqZm1Rckd3SF9mdHRRb3R2S0tfVkE3TWYyaUdtZzltSmF0SFNRbGlzX1hEN3k0X1VfRzFKdEkwOVc1OXlwVUxJOGxRRFNOVGcwb1BUN3dfQmIxSGpnREZnQUpFX3ZMbG8wZ1RNbFI5V1l6WkcwaFlJWTZUZkxsR0tLMHJrQW9OQUE9PQ" alt="Adams Accountants" /></div>
+          <p style="font-size:0.88rem;color:rgba(255,255,255,0.55);line-height:1.7;margin-bottom:16px;">Professional accounting for Birmingham's businesses. Est. 2001.</p>
+          <p style="font-size:0.82rem;color:rgba(255,255,255,0.4);">MZ Baig & MI Baig<br/>BA Hons Economics, B.Com, ICAP</p>
+        </div>
+        <div>
+          <h5>Navigation</h5>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+            <li><a href="industries.html"><i class="fas fa-chevron-right"></i> Industries</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            <li><a href="faq.html"><i class="fas fa-chevron-right"></i> FAQs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Services</h5>
+          <ul class="footer-links">
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Bookkeeping</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Self Assessment</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Company Accounts</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> VAT Returns</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Payroll Services</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-right"></i> CIS Returns</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <ul class="footer-contact" style="list-style:none;">
+            <li><i class="fas fa-phone"></i> <a href="tel:01217726555" style="color:rgba(255,255,255,0.7);">0121 772 6555</a></li>
+            <li><i class="fas fa-mobile-alt"></i> <a href="tel:07739345997" style="color:rgba(255,255,255,0.7);">07739 345997</a></li>
+            <li><i class="fas fa-envelope"></i> <a href="mailto:adamsaccountants786@hotmail.co.uk" style="color:rgba(255,255,255,0.7);">adamsaccountants786@hotmail.co.uk</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Adams House, 274 Green Lane, Small Heath, Birmingham B9 5DL</li>
+            <li><i class="fas fa-globe"></i> <a href="https://adamsaccountants.co.uk" style="color:var(--green-light);">adamsaccountants.co.uk</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2024 Adams Accountants. All rights reserved. | MZ Baig & MI Baig</p>
+        <p><a href="https://adamsaccountants.co.uk">adamsaccountants.co.uk</a></p>
+      </div>
+    </div>
+  </footer>
+</div><!-- END V3 -->
+
+<script src="js/main.js"></script>
+</body>
+</html>
